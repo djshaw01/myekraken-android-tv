@@ -1118,7 +1118,7 @@ dependencies = [
 [[package]]
 name = "myekraken-core"
 version = "0.3.0"
-source = "git+https://github.com/djshaw01/myekraken.git?rev=febe0112f857a1fe6ca6fcd3a6513344340d2052#febe0112f857a1fe6ca6fcd3a6513344340d2052"
+source = "git+https://github.com/djshaw01/myekraken.git?rev=3f3f84de6546d1483c049f8bb918040803c99530#3f3f84de6546d1483c049f8bb918040803c99530"
 dependencies = [
  "bytemuck",
  "directories",
@@ -1133,7 +1133,7 @@ dependencies = [
 [[package]]
 name = "myekraken-render"
 version = "0.3.0"
-source = "git+https://github.com/djshaw01/myekraken.git?rev=febe0112f857a1fe6ca6fcd3a6513344340d2052#febe0112f857a1fe6ca6fcd3a6513344340d2052"
+source = "git+https://github.com/djshaw01/myekraken.git?rev=3f3f84de6546d1483c049f8bb918040803c99530#3f3f84de6546d1483c049f8bb918040803c99530"
 dependencies = [
  "bytemuck",
  "half",
