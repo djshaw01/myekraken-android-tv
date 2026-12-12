@@ -1,0 +1,8 @@
+/target
+/build
+.DS_Store
+*.apk
+*.idsig
+*.keystore
+*.jks
+myekraken_airplay.conf

@@ -1,0 +1,34 @@
+[package]
+name = "myekraken-android"
+version = "0.3.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[lib]
+name = "myekraken_android"
+crate-type = ["cdylib"]
+
+[features]
+default = []
+airplay = ["dep:mdns-sd", "dep:openairplay2", "dep:tokio"]
+
+[dependencies]
+android-activity = { version = "=0.6.0", features = ["native-activity"] }
+android_logger = "=0.14.1"
+bytemuck = { version = "=1.25.2", features = ["derive"] }
+log = "=0.4.27"
+mdns-sd = { version = "=0.22.1", optional = true, default-features = false, features = ["logging"] }
+myekraken-core = { git = "https://github.com/djshaw01/myekraken.git", rev = "febe0112f857a1fe6ca6fcd3a6513344340d2052" }
+myekraken-render = { git = "https://github.com/djshaw01/myekraken.git", rev = "febe0112f857a1fe6ca6fcd3a6513344340d2052" }
+openairplay2 = { version = "=0.5.0", optional = true }
+pollster = "=0.4.0"
+raw-window-handle = "=0.6.2"
+tokio = { version = "=1.50.0", optional = true, features = ["macros", "rt-multi-thread", "sync", "time", "net"] }
+wgpu = "=24.0.5"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
